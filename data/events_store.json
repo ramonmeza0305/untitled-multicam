@@ -1,0 +1,215 @@
+[
+  {
+    "id": "match-1794159590116",
+    "code": "FUT-2817",
+    "sport": "futbol",
+    "title": "Jornada Dominical",
+    "tournament": "Liga Premier 2026-2",
+    "location": "Deportivo Sullivan",
+    "teamA": {
+      "name": "Borussia",
+      "shortName": "BOR",
+      "color": "#facc15",
+      "score": 2,
+      "logo": "⚽"
+    },
+    "teamB": {
+      "name": "Kiliwas",
+      "shortName": "KIL",
+      "color": "#000000",
+      "score": 2,
+      "logo": "⚡"
+    },
+    "status": "live",
+    "half": 1,
+    "matchMinute": 11,
+    "startTime": 1794159590116,
+    "spectatorCount": 1,
+    "cameras": [
+      {
+        "id": "cam-1-futbol-mw84ans4",
+        "name": "Cámara 1 · Grada Central (Plano General)",
+        "angle": "main",
+        "angleLabel": "Grada Central (Plano General)",
+        "cameraman": "Mateo M. (Oficial)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "1080p · 60 FPS",
+        "joinedAt": 1794155990116,
+        "votesUp": 54,
+        "votesDown": 2
+      },
+      {
+        "id": "cam-2-futbol-mw84ans4",
+        "name": "Cámara 2 · Portería Norte",
+        "angle": "goal_north",
+        "angleLabel": "Portería Norte",
+        "cameraman": "Sofía V. (Móvil Campo)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "1080p · 60 FPS",
+        "joinedAt": 1794156590116,
+        "votesUp": 41,
+        "votesDown": 3
+      },
+      {
+        "id": "cam-3-futbol-mw84ans4",
+        "name": "Cámara 3 · Banda & Zona Técnica",
+        "angle": "sideline",
+        "angleLabel": "Banda & Zona Técnica",
+        "cameraman": "Carlos R. (Cámara Banda)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "720p · 60 FPS",
+        "joinedAt": 1794157190116,
+        "votesUp": 28,
+        "votesDown": 5
+      },
+      {
+        "id": "cam-4-futbol-mw84ans4",
+        "name": "Cámara 4 · Tribuna Alta / Elevada",
+        "angle": "aerial",
+        "angleLabel": "Tribuna Alta / Elevada",
+        "cameraman": "Lucas P. (Dron / Torrecilla)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "1080p · 60 FPS",
+        "joinedAt": 1794157790116,
+        "votesUp": 36,
+        "votesDown": 1
+      }
+    ],
+    "events": [],
+    "highlights": [
+      {
+        "id": "clip-1794460425912-b9fw",
+        "title": "Jugada peligrosa 11:00",
+        "description": "Tiro a puerta",
+        "cameraName": "Cámara 1",
+        "angle": "main",
+        "minute": 11,
+        "durationSeconds": 10,
+        "videoUrl": "",
+        "createdAt": 1794460425912,
+        "expiresAt": 1794546825912,
+        "cameraman": "Mateo M.",
+        "likes": 1
+      }
+    ],
+    "matchSecond": 0,
+    "isClockRunning": true,
+    "sportDetails": {
+      "foulsA": 3,
+      "foulsB": 4,
+      "addedTime": 3
+    }
+  },
+  {
+    "id": "match-1794239925994",
+    "code": "FUT-3479",
+    "sport": "futbol",
+    "title": "Clasico con FB Live",
+    "tournament": "Torneo Local 2026",
+    "location": "Polideportivo Municipal",
+    "teamA": {
+      "name": "Equipo Local",
+      "shortName": "EQU",
+      "color": "#0284c7",
+      "score": 0,
+      "logo": "⚽"
+    },
+    "teamB": {
+      "name": "Equipo Visitante",
+      "shortName": "EQU",
+      "color": "#dc2626",
+      "score": 0,
+      "logo": "⚡"
+    },
+    "status": "live",
+    "half": 1,
+    "matchMinute": 7,
+    "startTime": 1794239925994,
+    "spectatorCount": 1,
+    "cameras": [
+      {
+        "id": "cam-fb-1794239925994",
+        "name": "Cámara 1 · Transmisión Facebook Live",
+        "angle": "main",
+        "angleLabel": "Stream Facebook Live",
+        "cameraman": "Página Facebook Live",
+        "isLive": true,
+        "isRealDevice": true,
+        "fps": 60,
+        "resolution": "1080p · Facebook Live",
+        "facebookUrl": "https://www.facebook.com/watch/live/?v=1234567890",
+        "joinedAt": 1794239925994,
+        "votesUp": 18,
+        "votesDown": 0
+      },
+      {
+        "id": "cam-2-futbol-mw9g4jca",
+        "name": "Cámara 2 · Portería Norte",
+        "angle": "goal_north",
+        "angleLabel": "Portería Norte",
+        "cameraman": "Sofía V. (Móvil Campo)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "1080p · 60 FPS",
+        "joinedAt": 1794236925994,
+        "votesUp": 41,
+        "votesDown": 3
+      },
+      {
+        "id": "cam-3-futbol-mw9g4jca",
+        "name": "Cámara 3 · Banda & Zona Técnica",
+        "angle": "sideline",
+        "angleLabel": "Banda & Zona Técnica",
+        "cameraman": "Carlos R. (Cámara Banda)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "720p · 60 FPS",
+        "joinedAt": 1794237525994,
+        "votesUp": 28,
+        "votesDown": 5
+      },
+      {
+        "id": "cam-4-futbol-mw9g4jca",
+        "name": "Cámara 4 · Tribuna Alta / Elevada",
+        "angle": "aerial",
+        "angleLabel": "Tribuna Alta / Elevada",
+        "cameraman": "Lucas P. (Dron / Torrecilla)",
+        "isLive": true,
+        "isRealDevice": false,
+        "fps": 60,
+        "resolution": "1080p · 60 FPS",
+        "joinedAt": 1794238125994,
+        "votesUp": 36,
+        "votesDown": 1
+      },
+      {
+        "id": "cam-custom-1794239930654",
+        "name": "Stream FB Pagina Club",
+        "angle": "sideline",
+        "angleLabel": "Stream FB Pagina Club",
+        "cameraman": "Club Oficial FB",
+        "isLive": true,
+        "isRealDevice": true,
+        "fps": 60,
+        "resolution": "1080p · Facebook Live",
+        "facebookUrl": "https://fb.watch/xyz123",
+        "joinedAt": 1794239930654,
+        "votesUp": 0,
+        "votesDown": 0
+      }
+    ],
+    "events": [],
+    "highlights": [],
+    "matchSecond": 23
+  }
+]

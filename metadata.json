@@ -1,0 +1,9 @@
+{
+  "name": "MultiCam Sports Live",
+  "description": "Plataforma colaborativa para grabar eventos y partidos deportivos en vivo desde múltiples ángulos con cambio instantáneo de cámara, repeticiones y marcador en tiempo real.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
